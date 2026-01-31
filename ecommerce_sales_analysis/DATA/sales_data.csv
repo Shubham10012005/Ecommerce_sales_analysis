@@ -1,0 +1,26 @@
+OrderID,Date,Product,Category,Price,Quantity,Customer,City,State
+1001,2024-01-05,Laptop,ElectRONICS,55000,1,Rahul,Mumbai,Maharashtra
+1002,2024-01-10,Mobile,ElectRONICS,20000,2,Amit,Pune,Maharashtra
+1003,2024-02-14,Headphones,ElectRONICS,3000,3,Neha,Delhi,Delhi
+1004,2024-02-20,Shoes,Fashion,2500,2,Riya,Bangalore,Karnataka
+1005,2024-03-05,Watch,Fashion,4000,1,Arjun,Hyderabad,Telangana
+1006,2024-03-18,Laptop,ElectRONICS,55000,1,Sneha,Chennai,Tamil Nadu
+1007,2024-03-22,T-shirt,Fashion,1000,4,Manish,Indore,Madhya Pradesh
+1008,2024-04-02,Tablet,ElectRONICS,18000,1,Karan,Ahmedabad,Gujarat
+1009,2024-04-07,Jeans,Fashion,2200,2,Pooja,Surat,Gujarat
+1010,2024-04-15,Smartwatch,ElectRONICS,7000,1,Rohit,Nagpur,Maharashtra
+1011,2024-04-18,Shoes,Fashion,2800,1,Anjali,Jaipur,Rajasthan
+1012,2024-05-01,Mobile,ElectRONICS,25000,1,Varun,Noida,Uttar Pradesh
+1013,2024-05-06,Headphones,ElectRONICS,3500,2,Kavya,Trivandrum,Kerala
+1014,2024-05-10,T-shirt,Fashion,1200,3,Sachin,Kolhapur,Maharashtra
+1015,2024-05-18,Laptop,ElectRONICS,62000,1,Nikhil,Bhopal,Madhya Pradesh
+1016,2024-06-02,Watch,Fashion,4500,2,Ayesha,Lucknow,Uttar Pradesh
+1017,2024-06-08,Tablet,ElectRONICS,20000,1,Deepak,Patna,Bihar
+1018,2024-06-14,Jeans,Fashion,2400,1,Meena,Chandigarh,Chandigarh
+1019,2024-06-20,Mobile,ElectRONICS,18000,2,Saurabh,Gwalior,Madhya Pradesh
+1020,2024-06-25,Shoes,Fashion,2600,2,Divya,Coimbatore,Tamil Nadu
+1021,2024-07-03,Smartwatch,ElectRONICS,9000,1,Akash,Thane,Maharashtra
+1022,2024-07-08,Headphones,ElectRONICS,2800,3,Simran,Amritsar,Punjab
+1023,2024-07-15,T-shirt,Fashion,900,5,Pratik,Nashik,Maharashtra
+1024,2024-07-22,Laptop,ElectRONICS,58000,1,Harsh,Ranchi,Jharkhand
+1025,2024-07-28,Watch,Fashion,5000,1,Isha,Dehradun,Uttarakhand
